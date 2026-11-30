@@ -6,7 +6,7 @@ export async function GET() {
   return new Response(JSON.stringify(D, null, 2), {
     headers: {
       'content-type': 'application/json; charset=utf-8',
-      'content-disposition': `attachment; filename="cuadra-${hoy}.json"`,
+      'content-disposition': `attachment; filename="pacioli-${hoy}.json"`,
     },
   });
 }

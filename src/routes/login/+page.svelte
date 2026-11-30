@@ -7,8 +7,8 @@
 
 <div class="fondo">
   <div class="caja">
-    <div class="sello">C</div>
-    <h1>Cuadra</h1>
+    <div class="sello">P</div>
+    <h1>Pacioli</h1>
     <p class="sub">Tu contabilidad, siempre en orden. Escribe la contraseña para entrar.</p>
     <form method="POST" onsubmit={() => (enviando = true)}>
       <div class="campo">

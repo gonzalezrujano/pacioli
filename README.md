@@ -1,6 +1,6 @@
-# Cuadra
+# Pacioli
 
-> Contabilidad clara para emprendimientos SaaS: partida doble sin dolor, reportes al día y un asistente con IA que registra lo que le cuentas.
+> Contabilidad clara para emprendimientos SaaS. Se llama así por Luca Pacioli, que en 1494 publicó la partida doble: partida doble sin dolor, reportes al día y un asistente con IA que registra lo que le cuentas.
 
 Programa de contabilidad de gestión. Primer cliente: Sinda (SvelteKit, se despliega en Vercel).
 Todo lo que hay que saber, teoría incluida, está en **[MANUAL.md](MANUAL.md)** (también dentro de la app, en «Manual»).

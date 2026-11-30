@@ -1,7 +1,7 @@
 {
-  "name": "cuadra",
+  "name": "pacioli",
   "version": "1.0.0",
-  "description": "Cuadra: contabilidad clara para emprendimientos SaaS, con asistente de IA",
+  "description": "Pacioli: contabilidad clara para emprendimientos SaaS, con asistente de IA",
   "private": true,
   "type": "module",
   "scripts": {

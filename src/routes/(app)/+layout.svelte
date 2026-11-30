@@ -40,7 +40,7 @@
   <aside class="lateral" class:abierto={menuAbierto}>
     <a href="/" class="marca">
       <span class="sello">{inicial}</span>
-      <span class="marca-texto">{data.datos.config.empresa}<small>Cuadra</small></span>
+      <span class="marca-texto">{data.datos.config.empresa}<small>Pacioli</small></span>
     </a>
 
     <a href="/registrar" class="registrar" class:activo={activo('/registrar')}>
