@@ -133,7 +133,7 @@
   </div>
 </div>
 
-<p class="ayuda">Datos guardados en: <b>{data.modo === 'sqlite' ? 'SQLite local (datos/contabilidad.db)' : 'Supabase'}</b></p>
+<p class="ayuda">Datos guardados en: <b>{data.modo === 'sqlite' ? 'SQLite local (datos/contabilidad.db)' : 'Turso (SQLite en la nube)'}</b></p>
 
 <style>
   .contexto { font-size: 14px; line-height: 1.55; min-height: 220px; resize: vertical; }

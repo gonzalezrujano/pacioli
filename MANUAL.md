@@ -361,21 +361,19 @@ npx pnpm@10 dev
 
 Abre `http://localhost:5173`. En local no pide contraseña (a menos que la configures en un archivo `.env`).
 
-### Publicarlo en internet (Vercel + Supabase)
+### Publicarlo en internet (Vercel + Turso)
 
-En Vercel no hay disco para guardar archivos, así que en producción los datos van a **Supabase**.
+En Vercel no hay disco para guardar archivos, así que en producción los datos van a **Turso**: es la misma base SQLite que usas en local, pero en la nube. Su plan gratis alcanza de sobra y no se pausa si pasas días sin entrar.
 
-1. **Crea un proyecto en Supabase** (te recomendamos uno nuevo y separado del de Sinda, para que los datos contables no estén junto a los de producción). En el panel: SQL Editor → pega el contenido de `supabase/esquema.sql` → Run.
-2. En Supabase → Project Settings → API, copia la **Project URL** y la **llave secreta** (según la versión del panel se llama *secret* o *service_role*; nunca la pongas en el navegador ni la compartas).
-3. **Sube el proyecto a Vercel**: desde la carpeta `contabilidad`, `npx vercel` (o súbelo a un repo de GitHub e impórtalo en vercel.com).
-4. En Vercel → Settings → Environment Variables agrega:
+1. **Sube el proyecto a Vercel**: desde la carpeta `pacioli`, `npx vercel` (o súbelo a un repo de GitHub e impórtalo en vercel.com).
+2. **Crea la base**: `npx vercel install tursocloud` (o en Vercel → Storage → Turso). La integración crea la base y agrega sola `TURSO_DATABASE_URL` y `TURSO_AUTH_TOKEN` al proyecto. Las tablas se crean solas la primera vez que entras.
+3. En Vercel → Settings → Environment Variables agrega:
    - `CONTA_CLAVE`: la contraseña para entrar (larga, que no uses en otro lado).
    - `CONTA_SECRETO`: un texto largo aleatorio (sirve para firmar la sesión).
-   - `SUPABASE_URL` y `SUPABASE_SERVICE_ROLE_KEY`: la URL y la llave secreta del paso 2.
-5. Vuelve a desplegar. Entra desde el celular, pon la contraseña y guárdala en «Agregar a pantalla de inicio» para tenerla como app.
-6. **Pasar los datos de la prueba local**: en la versión local, Configuración → Descargar copia; en la versión de internet, Configuración → Restaurar copia.
+4. Vuelve a desplegar. Entra desde el celular, pon la contraseña y guárdala en «Agregar a pantalla de inicio» para tenerla como app.
+5. **Pasar los datos de la prueba local**: en la versión local, Configuración → Descargar copia; en la versión de internet, Configuración → Restaurar copia.
 
-Sin `CONTA_CLAVE` o sin Supabase, la versión publicada se niega a funcionar: así nunca queda expuesta por accidente.
+Sin `CONTA_CLAVE` o sin Turso, la versión publicada se niega a funcionar: así nunca queda expuesta por accidente.
 
 ## Glosario
 
