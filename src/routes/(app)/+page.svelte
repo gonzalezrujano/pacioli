@@ -54,7 +54,7 @@
 
 <div class="encabezado">
   <div>
-    <h1>{saludo} <span class="mano">👋</span></h1>
+    <h1>{saludo}</h1>
     <p class="sub">Así va {D.config.empresa} en <b>{nombreMes(mes)}</b>.</p>
   </div>
   <div class="selector-mes">
@@ -82,7 +82,7 @@
   <div class="cifra destacada" class:perdida={r.resultado < 0}>
     <div class="et"><Icono n="tendencia" t={14} /> Resultado del mes</div>
     <div class="val">{usd(r.resultado)}</div>
-    <div class="nota">{r.resultado > 0 ? '¡Ganancia! 🎉' : r.resultado < 0 ? 'Pérdida' : 'Sin movimientos aún'}</div>
+    <div class="nota">{r.resultado > 0 ? 'Ganancia del mes' : r.resultado < 0 ? 'Pérdida' : 'Sin movimientos aún'}</div>
   </div>
   <div class="cifra">
     <div class="et">Ingresos {@render delta(variacion(r.totalIngresos, ant.totalIngresos))}</div>
@@ -203,9 +203,8 @@
 </div>
 
 <style>
-  .mano { display: inline-block; font-size: .8em; }
-  .bienvenida { background: var(--acento-suave); }
-  .bienvenida :global(svg) { color: var(--acento); }
+  .bienvenida { background: var(--oro-suave); }
+  .bienvenida :global(svg) { color: var(--oro); }
   .kpis { margin-bottom: 18px; }
   @media (min-width: 900px) { .kpis { grid-template-columns: repeat(4, 1fr); } }
   .kpis .et { flex-wrap: wrap; }
@@ -225,7 +224,7 @@
   .gasto-fila + .gasto-fila { border-top: 1px solid var(--linea); }
   .gf-top { display: flex; justify-content: space-between; gap: 10px; font-size: 14px; }
   .gasto-fila .barra-prop > span { background: var(--serie-egresos); }
-  .gasto-fila .barra-prop > span.costo { background: var(--rojo); opacity: .75; }
+  .gasto-fila .barra-prop > span.costo { background: var(--serie-ingresos); }
   .movs { padding: 6px 18px; }
   .mov { display: flex; align-items: center; gap: 12px; padding: 11px 0; }
   .mov + .mov { border-top: 1px solid var(--linea); }

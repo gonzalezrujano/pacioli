@@ -120,13 +120,13 @@
     try {
       if (modo === 'editar') {
         await api('PUT', '/api/asientos', { asiento: r.asiento });
-        avisar('Cambios guardados ✓');
+        avisar('Cambios guardados');
         goto('/diario');
         return;
       }
       await api('POST', '/api/asientos', { asiento: r.asiento });
       if (pideTasa && N.num(f.tasa) > 0) localStorage.setItem('conta:tasa', f.tasa);
-      avisar('Guardado ✓ ' + r.asiento.descripcion);
+      avisar('Guardado: ' + r.asiento.descripcion);
       if (modo === 'duplicar') {
         goto('/diario');
         return;
@@ -488,7 +488,7 @@
   }
   .pie-manual { justify-content: space-between; margin-top: 4px; }
   .cuadre { font-size: 13px; font-variant-numeric: tabular-nums; display: inline-flex; align-items: center; gap: 5px; padding: 4px 10px; border-radius: 999px; background: var(--gris-suave); color: var(--suave); }
-  .cuadre.ok-c { background: var(--acento-suave); color: var(--acento); font-weight: 600; }
+  .cuadre.ok-c { background: var(--exito-suave); color: var(--exito); font-weight: 600; }
   .cuadre.mal-c { background: var(--rojo-suave); color: var(--rojo); }
 
   .guardar { display: flex; flex-direction: column; align-items: center; gap: 6px; margin-top: 6px; }
@@ -497,6 +497,6 @@
   kbd { font-family: var(--texto); font-size: 11px; border: 1px solid var(--linea-fuerte); border-bottom-width: 2px; border-radius: 5px; padding: 0 5px; background: var(--papel-2); }
 
   .lado-previa .previa { margin: 0; background: var(--papel); border-style: dashed; }
-  .previa.lista { border-style: solid; border-color: color-mix(in srgb, var(--acento) 40%, var(--linea)); }
-  .cuadra-ok { margin-top: 10px; padding-top: 8px; border-top: 1px solid var(--linea); font-size: 12px; color: var(--acento); font-weight: 600; display: flex; gap: 5px; align-items: center; }
+  .previa.lista { border-style: solid; border-color: color-mix(in srgb, var(--exito) 40%, var(--linea)); }
+  .cuadra-ok { margin-top: 10px; padding-top: 8px; border-top: 1px solid var(--linea);  font-size: 12px; color: var(--exito); font-weight: 600; display: flex; gap: 5px; align-items: center; }
 </style>

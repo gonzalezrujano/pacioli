@@ -102,7 +102,7 @@
   .segmento button:hover:not(.sel) { background: none; color: var(--tinta); }
   .segmento button.sel { background: var(--papel); color: var(--tinta); box-shadow: var(--sombra); }
   .nombre { display: flex; gap: 10px; align-items: center; }
-  .avatar { width: 32px; height: 32px; border-radius: 50%; background: var(--acento-suave); color: var(--acento); display: grid; place-items: center; font-weight: 700; flex: none; }
+  .avatar { width: 32px; height: 32px; border-radius: 50%; background: var(--azul-suave); color: var(--azul); display: grid; place-items: center; font-weight: 700; flex: none; }
   .nombre .ayuda { margin: 0; }
   td .barra-prop { margin: 8px 0 0 42px; max-width: 360px; }
   .barra-prop .egreso { background: var(--serie-egresos); }
