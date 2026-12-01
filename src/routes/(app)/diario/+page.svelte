@@ -141,7 +141,7 @@
           <div class="meta">
             <span class="etiqueta tipo">{t.corto}</span>
             {#if a.original?.tasa}<span class="etiqueta">tasa {a.original.tasa}</span>{/if}
-            {#if a.nota}<span class="nota"><Icono n="lapiz" t={12} /> {a.nota}</span>{/if}
+            {#if a.nota}<span class="nota">📝 {a.nota}</span>{/if}
           </div>
         </div>
         <div class="monto num-tab">{usd(monto(a))}</div>
@@ -169,7 +169,6 @@
   .asiento { padding: 14px 16px; margin-bottom: 8px; border-left: 3px solid var(--t); }
   .cabeza { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; gap: 4px 12px; align-items: start; margin-bottom: 10px; }
   .titulo b { display: block; line-height: 1.35; }
-  .meta .nota { display: inline-flex; align-items: center; gap: 4px; }
   .meta { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; margin-top: 3px; font-size: 12px; color: var(--suave); }
   .monto { font-weight: 700; white-space: nowrap; padding-top: 6px; }
   .botones { grid-column: 2 / -1; display: flex; gap: 6px; }

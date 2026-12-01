@@ -43,7 +43,7 @@
       <span class="marca-texto">{data.datos.config.empresa}<small>Pacioli</small></span>
     </a>
 
-    <a href="/registrar" class="registrar boton oro" class:activo={activo('/registrar')}>
+    <a href="/registrar" class="registrar" class:activo={activo('/registrar')}>
       <Icono n="mas" t={18} grosor={2.4} /> Registrar movimiento
     </a>
 
@@ -98,7 +98,7 @@
     position: fixed; z-index: 40; top: 0; bottom: 0; left: 0; width: 264px;
     background: var(--oscuro); color: var(--sobre-oscuro);
     padding: max(20px, env(safe-area-inset-top)) 14px 18px; overflow-y: auto;
-    transform: translateX(-100%); transition: transform var(--medio) var(--curva);
+    transform: translateX(-100%); transition: transform .22s ease;
     display: flex; flex-direction: column;
   }
   .lateral.abierto { transform: none; box-shadow: var(--sombra-alta); }
@@ -108,17 +108,20 @@
   .marca { display: flex; align-items: center; gap: 11px; color: inherit; text-decoration: none; padding: 2px 8px 18px; }
   .sello {
     width: 38px; height: 38px; border-radius: 11px; display: grid; place-items: center; flex: none;
-    background: linear-gradient(145deg, #e6bd45, #b8861a); color: #0d1a33;
-    font-family: var(--display); font-size: 22px; font-weight: 600;
-    box-shadow: inset 0 1px 0 rgba(255, 255, 255, .35), 0 4px 12px rgba(212, 160, 23, .25);
+    background: linear-gradient(145deg, #3a9a6c, #1f6b4a); color: #fff;
+    font-family: var(--display); font-size: 21px; font-weight: 700;
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, .25);
   }
   .marca-texto { font-family: var(--display); font-size: 19px; font-weight: 600; line-height: 1.1; display: flex; flex-direction: column; }
   .marca-texto small { font-family: var(--texto); font-size: 11.5px; font-weight: 500; opacity: .55; letter-spacing: .04em; text-transform: uppercase; margin-top: 2px; }
 
   .registrar {
-    display: flex; width: 100%; padding: 11px 12px; border-radius: 11px; margin-bottom: 16px;
-    box-shadow: 0 6px 18px rgba(212, 160, 23, .22);
+    display: flex; align-items: center; justify-content: center; gap: 8px; padding: 11px 12px; border-radius: 11px;
+    background: #2f8a5f; color: #fff; text-decoration: none; font-weight: 600; margin-bottom: 14px;
+    box-shadow: 0 4px 14px rgba(47, 138, 95, .35); transition: background .15s, transform .05s;
   }
+  .registrar:hover { background: #36a06e; }
+  .registrar:active { transform: translateY(1px); }
 
   nav:not(.pestañas) { flex: 1; }
   nav:not(.pestañas) a {
@@ -127,13 +130,9 @@
     transition: background .12s, opacity .12s;
   }
   nav:not(.pestañas) a:hover { background: rgba(255, 255, 255, .07); opacity: 1; }
-  nav:not(.pestañas) a { position: relative; }
-  nav:not(.pestañas) a.activo { background: rgba(255, 255, 255, .09); font-weight: 600; opacity: 1; }
-  nav:not(.pestañas) a.activo::before {
-    content: ''; position: absolute; left: -14px; top: 7px; bottom: 7px; width: 3px; border-radius: 0 3px 3px 0; background: #d4a017;
-  }
-  nav:not(.pestañas) a.activo :global(svg) { color: #e6bd45; }
-  .nuevo { margin-left: auto; font-size: 10.5px; font-weight: 700; letter-spacing: .05em; padding: 1px 7px; border-radius: 6px; background: rgba(212, 160, 23, .18); color: #e6bd45; border: 1px solid rgba(212, 160, 23, .35); }
+  nav:not(.pestañas) a.activo { background: rgba(255, 255, 255, .12); font-weight: 600; opacity: 1; }
+  nav:not(.pestañas) a.activo :global(svg) { color: #6fd0a2; }
+  .nuevo { margin-left: auto; font-size: 10px; font-weight: 700; letter-spacing: .04em; padding: 1px 6px; border-radius: 6px; background: linear-gradient(135deg, #2f8a5f, #b8862f); color: #fff; }
   .separador { font-size: 10.5px; text-transform: uppercase; letter-spacing: .1em; opacity: .42; margin: 18px 11px 6px; font-weight: 600; }
   .pie { margin-top: 18px; font-size: 12px; display: grid; gap: 8px; padding: 0 4px; }
   .modo { display: flex; align-items: center; gap: 7px; background: rgba(255, 255, 255, .06); border-radius: 8px; padding: 6px 10px; opacity: .8; }
@@ -160,7 +159,7 @@
   .pestañas .activo { color: var(--acento); font-weight: 650; }
   .pestañas .centro .ic {
     width: 48px; height: 48px; margin-top: -22px; border-radius: 16px; display: grid; place-items: center;
-    background: var(--oro-vivo); color: var(--sobre-oro); box-shadow: 0 6px 16px rgba(212, 160, 23, .4);
+    background: var(--acento); color: var(--sobre-acento); box-shadow: 0 6px 16px color-mix(in srgb, var(--acento) 45%, transparent);
     border: 3px solid var(--fondo);
   }
   .pestañas .centro .tx { margin-top: 1px; }
@@ -172,8 +171,8 @@
     background: var(--oscuro-2); color: #fff; padding: 13px 16px; border-radius: 12px; box-shadow: var(--sombra-alta);
     animation: entra .25s ease;
   }
-  .aviso :global(svg) { color: #6ee7a0; flex: none; }
-  .aviso.mal { background: #9a2a1f; }
+  .aviso :global(svg) { color: #6fd0a2; flex: none; }
+  .aviso.mal { background: #a23526; }
   .aviso.mal :global(svg) { color: #fff; }
   @keyframes entra { from { opacity: 0; transform: translateY(10px); } }
 

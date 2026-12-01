@@ -130,7 +130,7 @@
   }
   async function confirmarTodas(m) {
     for (const p of m.propuestas) await confirmar(p);
-    avisar('Todo guardado');
+    avisar('Todo guardado ✓');
   }
 
   function nueva() {
@@ -309,7 +309,7 @@
 
   .avatar-ia {
     width: 32px; height: 32px; border-radius: 10px; flex: none; display: grid; place-items: center; color: #fff;
-    background: linear-gradient(140deg, #1e3a6e, #0d1a33 60%, #b8861a);
+    background: linear-gradient(135deg, #2f8a5f, #1f6b4a 55%, #b8862f);
   }
   .avatar-ia.grande { width: 58px; height: 58px; border-radius: 18px; margin: 0 auto 10px; }
 
@@ -347,7 +347,7 @@
   .propuesta { background: var(--papel); border: 1px solid var(--linea); border-left: 3px solid var(--t); border-radius: 12px; padding: 12px 14px; box-shadow: var(--sombra); transition: opacity .2s; }
   .propuesta.peligro { border-left-color: var(--rojo); background: color-mix(in srgb, var(--rojo-suave) 40%, var(--papel)); }
   .propuesta.descartado { opacity: .5; }
-  .propuesta.guardado { border-color: color-mix(in srgb, var(--exito) 45%, var(--linea)); border-left-color: var(--exito); }
+  .propuesta.guardado { border-color: color-mix(in srgb, var(--acento) 45%, var(--linea)); border-left-color: var(--acento); }
   .p-cab { display: flex; gap: 10px; align-items: flex-start; margin-bottom: 8px; }
   .p-cab .ficha { width: 30px; height: 30px; border-radius: 9px; }
   .p-titulo { flex: 1; min-width: 0; }
@@ -359,8 +359,8 @@
   .p-pie { display: flex; gap: 6px; align-items: center; margin-top: 10px; padding-left: 40px; flex-wrap: wrap; }
   .p-error { color: var(--rojo); font-size: 12.5px; }
   .peligro-lleno { background: var(--rojo); border-color: var(--rojo); color: #fff; }
-  .peligro-lleno:hover:not(:disabled) { filter: brightness(.9); background: var(--rojo) !important; border-color: var(--rojo) !important; }
-  .ok-chico { color: var(--exito); font-weight: 600; font-size: 13px; display: inline-flex; gap: 4px; align-items: center; }
+  .peligro-lleno:hover:not(:disabled) { background: #8f2e22 !important; border-color: #8f2e22 !important; }
+  .ok-chico { color: var(--acento); font-weight: 600; font-size: 13px; display: inline-flex; gap: 4px; align-items: center; }
   .todas { justify-self: start; }
   @media (max-width: 560px) {
     .propuesta :global(.lineas), .p-pie { padding-left: 0; }
@@ -382,7 +382,7 @@
     border: none; box-shadow: none !important; padding: 8px 0; resize: none; background: transparent;
     field-sizing: content; max-height: 180px; min-height: 24px; line-height: 1.45;
   }
-  .enviar { width: 44px; height: 44px; padding: 0; border-radius: 12px; flex: none; }
+  .enviar { width: 42px; height: 42px; padding: 0; border-radius: 12px; flex: none; }
   .pie-nota { font-size: 11.5px; color: var(--tenue); text-align: center; margin: 6px 0 0; }
   .modelo { font-family: var(--mono); font-size: 10.5px; }
 </style>

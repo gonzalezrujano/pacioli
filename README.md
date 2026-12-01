@@ -19,15 +19,6 @@ npx pnpm@10 test           # pruebas de la lógica contable
 2. Vercel: variables `CONTA_CLAVE`, `CONTA_SECRETO`, `SUPABASE_URL`, `SUPABASE_SERVICE_ROLE_KEY` y, para el asistente, `VERTEX_SERVICE_ACCOUNT`, `VERTEX_PROJECT_ID`, `VERTEX_LOCATION` (ver `.env.example`).
 3. `npx vercel --prod` desde esta carpeta.
 
-## Sistema visual
-
-Identidad «tinta y oro» (definida con el plugin UI UX Pro Max, perfil *Banking/Traditional Finance* + estilo *Financial Dashboard*):
-
-- **Azul tinta** `#1e3a6e` para botones, enlaces y foco (confianza). **Oro** `#d4a017` solo para la marca y el llamado principal (Registrar).
-- **Verde y rojo** reservados para ganancia y pérdida, nunca como decoración.
-- Tipografía **IBM Plex Sans** (texto y cifras tabulares) + **IBM Plex Serif** (títulos).
-- Modo oscuro completo con los mismos tokens (`src/app.css`), colores de gráficos validados para daltonismo, botones de al menos 44 px en pantallas táctiles, sin emoji como íconos.
-
 ## Estructura
 
 - `src/lib/nucleo.js`: reglas contables (partida doble, armado de asientos, reportes). Sin dependencias.

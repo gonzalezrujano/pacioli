@@ -32,7 +32,7 @@
     min-height: 100vh; display: grid; place-items: center; padding: 20px;
     background:
       radial-gradient(ellipse at 20% 0%, color-mix(in srgb, var(--acento) 18%, transparent), transparent 55%),
-      radial-gradient(ellipse at 100% 100%, color-mix(in srgb, var(--oro-vivo) 14%, transparent), transparent 50%),
+      radial-gradient(ellipse at 100% 100%, color-mix(in srgb, var(--serie-egresos) 12%, transparent), transparent 50%),
       var(--fondo);
   }
   .caja {
@@ -41,8 +41,8 @@
   }
   .sello {
     width: 56px; height: 56px; margin: 0 auto 14px; border-radius: 16px; display: grid; place-items: center;
-    background: linear-gradient(145deg, #e6bd45, #b8861a); color: #0d1a33; font-family: var(--display); font-size: 30px; font-weight: 600;
-    box-shadow: inset 0 1px 0 rgba(255, 255, 255, .35), 0 8px 22px rgba(212, 160, 23, .35);
+    background: linear-gradient(145deg, #3a9a6c, #1f6b4a); color: #fff; font-family: var(--display); font-size: 30px; font-weight: 700;
+    box-shadow: 0 8px 20px rgba(31, 107, 74, .35);
   }
   form { text-align: left; margin-top: 8px; }
   .con-boton { position: relative; }
